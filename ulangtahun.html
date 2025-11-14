@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Ucapan Ulang Tahun</title>
+  <style>
+    body {
+      text-align: center;
+      margin-top: 40px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fff0f6;
+      overflow-x: hidden;
+    }
+    h1 {
+      color: deeppink;
+      font-size: 2em;
+    }
+    p {
+      font-size: 1.2em;
+      color: #444;
+      max-width: 600px;
+      margin: 20px auto;
+      line-height: 1.6;
+    }
+    .gallery {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 30px;
+    }
+    .gallery img {
+      width: 200px;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    .video-button {
+      margin-top: 40px;
+    }
+    a.button {
+      padding: 10px 20px;
+      background-color: deeppink;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1em;
+      transition: background-color 0.3s;
+    }
+    a.button:hover {
+      background-color: hotpink;
+    }
+
+    /* 🎵 Lirik berjalan */
+    .lyrics-container {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      background-color: rgba(255, 182, 193, 0.25);
+      margin-top: 60px;
+      height: 80px;
+      border-top: 2px solid #ffaad4;
+      border-bottom: 2px solid #ffaad4;
+    }
+    .lyrics {
+      position: absolute;
+      white-space: nowrap;
+      color: #d63384;
+      font-weight: bold;
+      font-size: 1.1em;
+      padding: 10px 0;
+      animation: scrollLyrics 150s linear infinite;
+    }
+    @keyframes scrollLyrics {
+      0% { left: 100%; }
+      100% { left: -250%; }
+    }
+  </style>
+</head>
+<body>
+  <h1>🎉 Barakallah fii Umrik, Istriku Tercinta 🎂</h1>
+  <p>
+    Setiap hari bersamamu adalah hadiah, tapi hari ini adalah hari yang spesial.  
+    <br>Selamat ulang tahun, sayang! 💖  
+    <br>Semoga semua impianmu menjadi kenyataan ✨
+  </p>
+
+  <div class="gallery">
+    <img src="atika1.jpg" alt="Atika 1">
+    <img src="atika2.jpg" alt="Atika 2">
+    <img src="atika3.jpg" alt="Atika 3">
+    <img src="atika4.jpg" alt="Atika 4">
+  </div>
+
+  <div class="video-button">
+    <a href="video.html" class="button">🎬 Putar Video Kenangan</a>
+  </div>
+
+  <!-- 🎵 Musik Romantis -->
+  <audio autoplay loop>
+    <source src="teman-hidup.mp3" type="audio/mpeg">
+    Browser kamu tidak mendukung pemutaran audio.
+  </audio>
+
+  <!-- 🎤 Lirik berjalan penuh -->
+  <div class="lyrics-container">
+    <div class="lyrics">
+      🎶 Dia indah peretas gundah, dia yang selama ini ku nanti. Pembawa sejuk, pemanja rasa, dia yang selalu ada untukku.
+      Di dekatnya aku lebih tenang, bersamanya jalan lebih terang.
+      Tetaplah bersamaku jadi teman hidupku, berdua kita hadapi dunia.
+      Kau milikku, ku milikmu, kita satukan tuju. Bersama arungi derasnya waktu.
+      Kau milikku, ku milikmu. Kau milikku, ku milikmu.
+      Di dekatnya aku lebih tenang, bersamanya jalan lebih terang.
+      Tetaplah bersamaku jadi teman hidupku, berdua kita hadapi dunia.
+      Kau milikku, ku milikmu, kita satukan tuju. Bersama arungi derasnya waktu.
+      Bila di depan nanti banyak cobaan untuk kisah cinta kita, jangan cepat menyerah.
+      Kau punya aku, ku punya kamu, selamanya akan begitu.
+      Tetaplah bersamaku jadi teman hidupku, berdua kita hadapi dunia.
+      Kau milikku, ku milikmu, kita satukan tuju. Bersama arungi derasnya waktu.
+      Kau milikku, ku milikmu. Kau jiwa yang selalu aku puja. 🎶
+    </div>
+  </div>
+</body>
+</html>
